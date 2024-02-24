@@ -44,23 +44,23 @@
 
   [<img width="75%" src="files/002-import-project-3.png" />](files/002-import-project-3.png "アーカイブ・ファイルの選択")
 
-- LPCXpressoのインストールフォルダ（デフォルトは `C:\nxp\LPCXpresso_8.2.2_650`）から「lpcxpresso → Examples → Legacy」へと進み、
+- LPCXpressoのインストールフォルダ（デフォルトは `C:\nxp\LPCXpresso_8.2.2_650`）から「lpcxpresso → Examples → Legacy」へと進み、  
 
- [<img width="75%" src="files/003-import-archive-1.png" />](files/003-import-archive-1.png "プロジェクト・サンプル（レガシー）")
+  [<img width="75%" src="files/003-import-archive-1.png" />](files/003-import-archive-1.png "プロジェクト・サンプル（レガシー）")
 
-  「CMSIS_CORE」から「CMSIS_CORE_Latest.zip」を選択すると、
+  「CMSIS_CORE」から「CMSIS_CORE_Latest.zip」を選択すると、  
 
   [<img width="75%" src="files/003-import-archive-2.png" />](files/003-import-archive-2.png "CMSIS_CORE_Latest.zipを選択")
 
-  アーカイブを解凍する準備ができたので「Next >」をクリックします。
+  アーカイブを解凍する準備ができたので「Next >」をクリックします。  
 
   [<img width="75%" src="files/003-import-archive-3.png" />](files/003-import-archive-3.png "アーカイブの解凍へ")
 
-- 多数のプロジェクトの中から「`CMSIS_CORE_LPC13xx(CMSIS_CORE_LPC13xx)`」だけを選択（LPC13Uxxではないので注意）し、「Option」の「Copy projects into workspace」にチェックがついていることを確認したら「Finish」です。
+- 多数のプロジェクトの中から「`CMSIS_CORE_LPC13xx(CMSIS_CORE_LPC13xx)`」だけを選択（LPC13Uxxではないので注意）し、「Option」の「Copy projects into workspace」にチェックがついていることを確認したら「Finish」です。  
 
   [<img width="75%" src="files/003-import-archive-4.png" />](003-import-archive-4.png "LPC1343用CMSISの選択")
 
-- 以上で `CMSIS_CORE_LPC13xx` のインポートは完了です。右上の「Project Explore」で `inc` と `src` の中身を確認しておきましょう。
+- 以上で `CMSIS_CORE_LPC13xx` のインポートは完了です。右上の「Project Explore」で `inc` と `src` の中身を確認しておきましょう。  
 
   [<img width="75%" src="files/003-import-archive-5.png" />](files/003-import-archive-5.png "インポートの完了")
 
