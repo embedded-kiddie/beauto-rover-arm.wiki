@@ -1,12 +1,18 @@
-### 2-2. USBシリアル通信サンプルプロジェクトのインポート
+### 2-3. USBシリアル通信サンプルプロジェクトのインポート
 
-[ビュートローバーARM] の搭載のCPUボード [VS-WRC103LV] には LPCXpresso でソースコードデバッグが可能なよう「LPC-Link 接続ポート」というデバッグポートが備わっていますが、NXP純正の [LPC-Link2] は絶版となっているらしく入手困難です（以前は秋月で2000円台で購入できたよう）。
+[ビュートローバーARM] の搭載のCPUボード [VS-WRC103LV] には LPCXpresso でソースコードデバッグが可能とする「LPC-Link 接続ポート」が備わっていますが、NXP 純正の [LPC-Link2] は絶版となっているらしく入手が困難です（以前は秋月で2000円台で購入できたよう）。
+
+SWD（Serial Wire Debug）をサポートしたJTAGエミュレータなら可能なのかもしれませんが、せめて追加コスト無しに USB（Universal Serial Bus）を介したシリアル通信で TeraTerm などに `printf()` の出力が出せるようにします。
 
 [<img width="100%" src="files/004-import-usbcdc-1.png" />](files/004-import-usbcdc-1.png "LPC-Link接続ポート")
 
-SWD（Serial Wire Debug）をサポートしたJTAGエミュレータなら可能なのかもしれませんが、せめて追加コスト無しに USB（Universal Serial Bus）を介したシリアル通信で TeraTerm などに `printf()` の出力が出せるようにしたいと思います。
+以下に usbcdc（USB Communications Device Class）のサンプルプロジェクトをインポートする手順を示します。
 
-そこで以下の手順に従い、usbcdc（USB Communications Device Class）のサンプルプロジェクトをインポートします。
+-----------以下を書くこと---------
+1. usbcdcのインポート
+2. プロジェクトへのファイルコピー
+3. ソースコードの改修
+--------------------------------
 
 [ビュートローバーARM]: https://www.vstone.co.jp/products/beauto_rover/index.html "Beauto Rover H8/ARM（ビュートローバー） | ヴイストン株式会社"
 

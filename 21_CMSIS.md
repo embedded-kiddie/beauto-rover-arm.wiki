@@ -42,6 +42,6 @@
 
   [<img width="100%" src="files/003-import-archive-5.png" />](files/003-import-archive-5.png "インポートの完了")
 
-次は「[USBシリアル通信サンプルプロジェクトのインポート]」です。
+次は「[2-2. ビュートローバー用新規プロジェクトの作成]」です。
 
-[USBシリアル通信サンプルプロジェクトのインポート]:https://github.com
+[2-2. ビュートローバー用新規プロジェクトの作成]:https://github.com
