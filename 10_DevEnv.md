@@ -9,6 +9,8 @@ NXP のアカウント登録後は、次の２つもダウンロードしてお�
 
 - [AN10973 - Using the LPC13xx low power modes and wake-up times on the LPCXpresso](https://www.nxp.jp/docs/en/application-note/AN10973_-_Using_the_LPC13xx_low_power_modes_and_wake-up_times_on_the_LPCXpresso.zip "LPC1343FBD48|Arm Cortex-M3|32-bit MCU | NXP Semiconductors") … スリープモード、ディープスリープモード、ディープパワーダウンといった消費電力低減機能のサンプルコードと実験結果がまとめられたアプリケーション・ノートです。
 
+---------------------------------------------------------------
+
 ※ [LPCXpressoの公式ページ] には、より新しい [MCUXpresso IDE] の利用が促されていますが、LPC1343には未対応のようです。
 
 ※ LPCXpressoはMac版もありますが、[VS-WRC103LV] と [USBとの接続に様々な問題] があるため断念し、[Parallels] を介して Windows 版で開発しています。
