@@ -83,7 +83,7 @@ SWD（Serial Wire Debug）をサポートしたJTAGエミュレータなら可�
   [<img width="100%" src="files/004-import-usbcdc-4.png" />](files/004-import-usbcdc-4.png "sci.cのダウンロード")  
 
   動作を確認するため `main()` のあるファイルに以下をコピペして下さい。  
-
+  
   ```C
   // TODO: insert other include files here
   #include <stdio.h>
@@ -138,7 +138,7 @@ SWD（Serial Wire Debug）をサポートしたJTAGエミュレータなら可�
   }
   ```
 
-  コンパイルし、ビュートローバーに焼き込んだら電源を入れ直し、Tera Term を立ち上げ、`VS-WRC003LV COM Port` につなぎます。  
+  コンパイルし、ビュートローバーに焼き込んだら電源を入れ直します。Tera Term を立ち上げ、`VS-WRC003LV COM Port` につなぎます。  
 
   [<img width="100%" src="files/004-import-usbcdc-5.png" />](files/004-import-usbcdc-5.png "Tera Termの設定")  
 
