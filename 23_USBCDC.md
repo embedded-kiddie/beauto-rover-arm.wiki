@@ -95,7 +95,7 @@ SWD（Serial Wire Debug）をサポートしたJTAGエミュレータなら可�
   int main(void) {
   	unsigned char data = 0;
 
-      // TODO: insert code here
+  	// TODO: insert code here
   	sciInit();
 
   	// リターンが送られてくるまで待機
