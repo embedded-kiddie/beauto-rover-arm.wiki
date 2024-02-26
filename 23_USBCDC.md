@@ -2,7 +2,7 @@
 
 [ビュートローバーARM] の搭載のCPUボード [VS-WRC103LV] には LPCXpresso でソースコードデバッグが可能とする「LPC-Link 接続ポート」が備わっていますが、NXP 純正の [LPC-Link2] は絶版となっているらしく入手が困難です（以前は秋月で2000円台で購入できたらしい…）。
 
-SWD（Serial Wire Debug）をサポートしたJTAGエミュレータなら可能なのかもしれませんが、せめて追加コスト無しに USB（Universal Serial Bus）を介したシリアル通信で TeraTerm などに `printf()` の出力が出せるように設定します。
+SWD（Serial Wire Debug）をサポートしたJTAGエミュレータなら可能なのかもしれませんが、せめて追加コスト無しに USB（Universal Serial Bus）を介して Tera Term などに `printf()` の出力が出せるように設定します。
 
 ① usbcdc（USB Communications Device Class）のサンプルプロジェクトをインポートし、  
 ② usbcdc から必要なファイルだけを自身のプロジェクトにコピーし、  
