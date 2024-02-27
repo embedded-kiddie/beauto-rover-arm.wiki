@@ -5,7 +5,7 @@
 - 1.2 [CMSISのインポートとプロジェクトの作成]
     - 1.2.1 [CMSIS_CORE_LPC13xxのインポート]  
     - 1.2.2 [ビュートローバー用新規プロジェクトの作成]  
-    - 1.2.3 [USBシリアル通信サンプルプロジェクトのインポート]  
+    - 1.2.3 [USBシリアル通信プロジェクトのインポート]  
 - 1.3 [サンプル・プロジェクトの探索]
 - 1.4 [あると良いもの（準備中）]()
 
@@ -22,6 +22,6 @@
 
 [ビュートローバー用新規プロジェクトの作成]:https://github.com/embedded-kiddie/beauto-rover-arm/wiki/122_MyProject "ビュートローバー用新規プロジェクトの作成"
 
-[USBシリアル通信サンプルプロジェクトのインポート]:https://github.com/embedded-kiddie/beauto-rover-arm/wiki/123_USBCDC "USBシリアル通信サンプルプロジェクトのインポート"
+[USBシリアル通信プロジェクトのインポート]:https://github.com/embedded-kiddie/beauto-rover-arm/wiki/123_USBCDC "USBシリアル通信プロジェクトのインポート"
 
 [サンプル・プロジェクトの探索]:https://github.com/embedded-kiddie/beauto-rover-arm/wiki/130_Samples "サンプル・プロジェクトの探索"
