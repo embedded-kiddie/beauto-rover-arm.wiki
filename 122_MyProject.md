@@ -35,7 +35,7 @@ CRP(Code Read Protection) と `src` ディレクトリに加えて `inc` ディ�
 [<img width="100%" src="files/005-my-project-7.png" />](files/005-my-project-7.png "Other options")
 
 #### 2. プロジェクト・プロパティの設定
-新規プロジェクトを作成後は、プロジェクトのプロパティを修正しないと実行形式のファイルが生成されません。
+新規プロジェクトを作成後は、プロジェクトのプロパティを修正し、エミュレータ経由で実行するための ARM ELF ファイル `.axf`（ARM Executable Format）を USB 経由の ISP（[In-System Programming]）でフラッシュに書き込むための `.bin` 形式に変換する設定を行います。
 
 作成したプロジェクトのソースコード（何でも良い）をメイン画面に表示させ、メニューから「Project → Properties」を選択します。
 
@@ -52,6 +52,9 @@ CRP(Code Read Protection) と `src` ディレクトリに加えて `inc` ディ�
 [LPCOpenライブラリ]:https://www.nxp.jp/design/design-center/software/development-software/mcuxpresso-software-and-tools-/lpcopen-libraries-and-examples:LPC-OPEN-LIBRARIES "LPCOpenライブラリと例 | NXP Semiconductors"
 
 [C Project (Semihosted)]:https://community.nxp.com/t5/LPCXpresso-IDE-FAQs/What-is-Semihosting/m-p/475390 "What is Semihosting? - NXP Community"
+
+[In-System Programming]:https://ja.wikipedia.org/wiki/In-System_Programming "In-System Programming - Wikipedia"
+
 --------------------------------------------------------
 
 次は [USBシリアル通信プロジェクトのインポート] です。

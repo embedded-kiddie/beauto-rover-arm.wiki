@@ -155,10 +155,6 @@ void sciExample(void) {
 
 お疲れ様でした。
 
-※ `printf()` は Redlib のライブラリを使っています。`scanf()` の方はオーバーライトすべきシステムコールが見つからず、`sciScanf()` でないと正しく動きません。ガマンして下さい。他にも Newlib とか NewlibNano とかあるので、そちらなら動くカモですが未確認です。悪しからず…
-
-[<img width="100%" src="files/004-import-usbcdc-8.png" />](files/004-import-usbcdc-8.png "Redlibの設定")
-
 [Vstone 社のダウンロードページ]:https://www.vstone.co.jp/products/vs_wrc103lv/download.html#03-6 "VS-WRC103LV - ダウンロード | ヴイストン株式会社"
 
 [「PCとのシリアル通信」サンプル]:https://www.vstone.co.jp/products/vs_wrc103lv/download/VS-WRC103LV_Sample_Serial_20170808.zip "「PCとのシリアル通信」サンプル"
@@ -166,6 +162,16 @@ void sciExample(void) {
 [`src/sci.c`]:https://github.com/embedded-kiddie/beauto-rover-arm/blob/main/src/sci.c "beauto-rover-arm/src/sci.c at main · embedded-kiddie/beauto-rover-arm"
 
 [`inc/sci.h`]:https://github.com/embedded-kiddie/beauto-rover-arm/blob/main/inc/sci.h "beauto-rover-arm/inc/sci.h at main · embedded-kiddie/beauto-rover-arm"
+
+--------------------------------------------------------
+
+※ [「PCとのシリアル通信」サンプル] は LPCXpresso 3.5 がベースの [LPCOpen] のバージョン 1.03（最終版は 2.05）をリンクしているようなので、必要なファイルだけをコピーすることにしました。
+
+※ `printf()` は Redlib のライブラリを使っています。`scanf()` の方はオーバーライトすべきシステムコールが見つからず、`sciScanf()` でないと正しく動きません。ガマンして下さい。他にも Newlib とか NewlibNano とかあるので、そちらなら動くカモですが未確認です。悪しからず…
+
+[<img width="100%" src="files/004-import-usbcdc-8.png" />](files/004-import-usbcdc-8.png "Redlibの設定")
+
+[LPCOpen]:https://www.nxp.jp/design/design-center/software/software-library/lpcopen-software-development-platform-lpc13xx:LPCOPEN-SOFTWARE-FOR-LPC13XX "LPCOpen Software for LPC13XX | NXP Semiconductors"
 --------------------------------------------------------
 
 [目次] のページに戻ります。
