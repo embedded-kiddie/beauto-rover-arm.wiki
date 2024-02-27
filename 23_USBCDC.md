@@ -149,7 +149,7 @@ void sciExample(void) {
 
 [<img width="100%" src="files/004-import-usbcdc-6.png" />](files/004-import-usbcdc-6.png "ボーレートの設定")
 
-最上部の表示が「Tera Term - [未接続] VT」から「COM3 - Tera Term VT」に変わったことを確認し、リターンキーを押して下さい。コピペしたプログラムが無事動くことを確認して完了です。
+最上部の表示が「`Tera Term - [未接続] VT`」から「`COM3 - Tera Term VT`」に変わったことを確認し、リターンキーを押します。コピペしたプログラムが無事動くことを確認して完了です。
 
 [<img width="100%" src="files/004-import-usbcdc-7.png" />](files/004-import-usbcdc-7.png "printfの動作")
 
@@ -157,7 +157,7 @@ void sciExample(void) {
 
 ※ `printf()` は Redlib のライブラリを使っています。`scanf()` の方はオーバーライトすべきシステムコールが見つからず、`sciScanf()` でないと正しく動きません。ガマンして下さい。他にも Newlib とか NewlibNano とかあるので、そちらなら動くカモですが未確認です。悪しからず…
 
-  [<img width="100%" src="files/004-import-usbcdc-8.png" />](files/004-import-usbcdc-8.png "Redlibの設定")
+[<img width="100%" src="files/004-import-usbcdc-8.png" />](files/004-import-usbcdc-8.png "Redlibの設定")
 
 [Vstone 社のダウンロードページ]:https://www.vstone.co.jp/products/vs_wrc103lv/download.html#03-6 "VS-WRC103LV - ダウンロード | ヴイストン株式会社"
 

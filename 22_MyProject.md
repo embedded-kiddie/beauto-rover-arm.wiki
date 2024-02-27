@@ -1,8 +1,8 @@
 ### 2-2. ビュートローバー用新規プロジェクトの作成
 
-既に何らかのプロジェクトは作成済みの場合は「2. プロジェクト・プロパティの設定」にスキップして OK です。
+ここでは、ビュートローバー用のプロジェクトを CMSIS と紐付けて作成し、コンパイル時に正しく実行ファイルが生成されるようプロジェクトのプロパティを設定する手順を示します。
 
-#### 1. 新規プロジェクトの作成
+#### 1. 新規プロジェクトの作成と CMSIS への紐付け
 
 左下の「Quickstart Panel」から「New project…」をクリック、「LPC13xx → C Project」を選択します。
 
@@ -41,7 +41,7 @@ CRP(Code Read Protection) と `src` ディレクトリに加えて `inc` ディ�
 
 [<img width="100%" src="files/005-my-project-8.png" />](files/005-my-project-8.png "Project properties")
 
-「C/C++ Build → Settings」と進み、① All Configuration を選択、② Build steps タブを選択、③ Post-build steps の Edit ボタンをクリックします。
+「C/C++ Build → Settings」と進み、① All Configuration を選択、② Build steps のタブを選択、③ Post-build steps の Edit ボタンをクリックします。
 
 [<img width="100%" src="files/005-my-project-9.png" />](files/005-my-project-9.png "Build steps")
 
