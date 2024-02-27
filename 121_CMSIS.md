@@ -41,6 +41,7 @@ LPCXpressoでワークスペースを開きます。ここでは空のワーク�
 以上で `CMSIS_CORE_LPC13xx` のインポートは完了です。左上の「Project Explore」で `inc` と `src` の中身を確認しておきましょう。
 
 [<img width="100%" src="files/003-import-archive-5.png" />](files/003-import-archive-5.png "インポートの完了")
+--------------------------------------------------------
 
 次は [ビュートローバー用新規プロジェクトの作成] です。
 

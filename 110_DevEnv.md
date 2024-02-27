@@ -7,7 +7,7 @@ NXP のアカウント登録後は、次の２つもダウンロードしてお�
 
 - [AN10973 - Using the LPC13xx low power modes and wake-up times on the LPCXpresso](https://www.nxp.jp/docs/en/application-note/AN10973_-_Using_the_LPC13xx_low_power_modes_and_wake-up_times_on_the_LPCXpresso.zip "LPC1343FBD48|Arm Cortex-M3|32-bit MCU | NXP Semiconductors") … スリープモード、ディープスリープモード、ディープパワーダウンといった消費電力低減機能のサンプルコードと実験結果がまとめられたアプリケーション・ノートです。
 
----------------------------------------------------------------
+--------------------------------------------------------
 
 ※ [LPCXpressoの公式ページ] には、より新しい [MCUXpresso IDE] の利用が促されていますが、LPC1343には未対応のようです。
 
@@ -34,3 +34,8 @@ NXP のアカウント登録後は、次の２つもダウンロードしてお�
 [Parallels]:https://www.parallels.com/jp/products/desktop/ "仮想マシンを利用して、 Mac で Windows を実行します |Parallels Desktop"
 
 [LPCXpresso 日本語化]:https://www.google.com/search?q=lpcxpresso+%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%8C%96 "LPCXpresso 日本語化 - Google 検索"
+--------------------------------------------------------
+
+次は [CMSISのインポートとプロジェクトの作成] です。
+
+[CMSISのインポートとプロジェクトの作成]:https://github.com/embedded-kiddie/beauto-rover-arm/wiki/120_Project "CMSISのインポートとプロジェクトの作成"
