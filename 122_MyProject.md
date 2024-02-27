@@ -53,6 +53,6 @@ CRP(Code Read Protection) と `src` ディレクトリに加えて `inc` ディ�
 
 [C Project (Semihosted)]:https://community.nxp.com/t5/LPCXpresso-IDE-FAQs/What-is-Semihosting/m-p/475390 "What is Semihosting? - NXP Community"
 
-次は「[2-3. USBシリアル通信サンプルプロジェクトのインポート]」です。
+次は [USBシリアル通信サンプルプロジェクトのインポート] です。
 
-[2-3. USBシリアル通信サンプルプロジェクトのインポート]:https://github.com
+[USBシリアル通信サンプルプロジェクトのインポート]:https://github.com/embedded-kiddie/beauto-rover-arm/wiki/123_USBCDC "USBシリアル通信サンプルプロジェクトのインポート"

@@ -1,4 +1,4 @@
-### 1.2.1 CMSIS_CORE_LPC13xx のインポート
+### 1.2.1 CMSIS_CORE_LPC13xxのインポート
 
 #### 1. LPCXpresso の起動
 LPCXpressoでワークスペースを開きます。ここでは空のワークスペースからはじめていますが、ヴイストン社の [VS-WRC103LV取扱説明書] の「6-4 サンプルプロジェクトのインポートとビルド」が終了したところからでOKです。  
@@ -42,6 +42,6 @@ LPCXpressoでワークスペースを開きます。ここでは空のワーク�
 
 [<img width="100%" src="files/003-import-archive-5.png" />](files/003-import-archive-5.png "インポートの完了")
 
-次は「[2-2. ビュートローバー用新規プロジェクトの作成]」です。
+次は [ビュートローバー用新規プロジェクトの作成] です。
 
-[2-2. ビュートローバー用新規プロジェクトの作成]:https://github.com
+[ビュートローバー用新規プロジェクトの作成]:https://github.com/embedded-kiddie/beauto-rover-arm/wiki/122_MyProject "ビュートローバー用新規プロジェクトの作成"
