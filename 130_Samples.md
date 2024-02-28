@@ -33,6 +33,16 @@ LPCXpresso のインストールディレクトリ、例えば `C:\nxp\LPCXpress
 [NXP による Code Red の買収]:https://finance.yahoo.com/news/nxp-acquires-code-red-technologies-070000191.html "NXP Acquires Code Red Technologies"
 
 [Amazon による買収]:https://monoist.itmedia.co.jp/mn/articles/2005/27/news042.html "アマゾン買収から2年半、「Amazon FreeRTOS」は最も手頃なRTOSに：リアルタイムOS列伝（2）（1/3 ページ） - MONOist"
+
+### 新規プロジェクト作成時の Wizard 選択について
+
+Quickstart Panel あるいはファイルメニューから新規プロジェクトを作成する際、下図のような選択肢が出てきます。この時の選択肢が上で解説したライブラリというワケです。
+
+[<img width="100%" src="files/006-wizard.png" />](files/006-wizard.png "新規プロジェクト作成時のWizard選択")
+  
+ちなみに `C Project (semihosted)` は、[USBシリアル通信プロジェクトのインポート] で解説した通り `Redlib (semihost)` が適用され、LPC-Link などでデバッグする際に PC をホストとして IDE のコンソールに `printf()` の出力を表示させたい場合の選択肢と思われます。
+
+[USBシリアル通信プロジェクトのインポート]:https://github.com/embedded-kiddie/beauto-rover-arm/wiki/123_USBCDC#lib ""
 --------------------------------------------------------
 
 [目次] のページに戻ります。

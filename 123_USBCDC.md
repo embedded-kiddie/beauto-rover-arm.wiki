@@ -167,11 +167,15 @@ void sciExample(void) {
 
 ※ [「PCとのシリアル通信」サンプル] は LPCXpresso 3.5 がベースの [LPCOpen] バージョン 1.03（最終版は 2.05）をリンクしているようなので、必要なファイルだけをコピーすることにしました。
 
-※ `printf()` は Redlib のライブラリを使っています。`scanf()` の方はオーバーライトすべきシステムコールが見つからず、`sciScanf()` でないと正しく動きません。ガマンして下さい。他にも Newlib とか NewlibNano とかあるので、そちらなら動くカモですが未確認です。悪しからず…
+<span id="lib">※</span>`printf()` は Redlib のライブラリを使っています。`scanf()` の方はオーバーライトすべきシステムコールが見つからず、`sciScanf()` でないと正しく動きません。[NXP のフォーラム] によると `(none)` が付いているライブラリが最小の [メモリフットプリント] ということで、ガマンして下さい。他にも Newlib とか NewlibNano とかあるので、そちらなら動くカモですが未確認です。悪しからず…
 
 [<img width="100%" src="files/004-import-usbcdc-8.png" />](files/004-import-usbcdc-8.png "Redlibの設定")
 
 [LPCOpen]:https://www.nxp.jp/design/design-center/software/software-library/lpcopen-software-development-platform-lpc13xx:LPCOPEN-SOFTWARE-FOR-LPC13XX "LPCOpen Software for LPC13XX | NXP Semiconductors"
+
+[NXP のフォーラム]:https://community.nxp.com/t5/LPCXpresso-IDE-FAQs/What-are-none-nohost-and-semihost-libraries/m-p/475327 "What are none, nohost and semihost libraries? - NXP Community"
+
+[メモリフットプリント]:https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%95%E3%83%83%E3%83%88%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88 "メモリー・フットプリント - Wikipedia"
 --------------------------------------------------------
 
 [目次] のページに戻ります。
