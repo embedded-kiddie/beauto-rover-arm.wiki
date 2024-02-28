@@ -34,6 +34,7 @@ NXP のアカウント登録後は、次の２つもダウンロードしてお�
 [Parallels]:https://www.parallels.com/jp/products/desktop/ "仮想マシンを利用して、 Mac で Windows を実行します |Parallels Desktop"
 
 [LPCXpresso 日本語化]:https://www.google.com/search?q=lpcxpresso+%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%8C%96 "LPCXpresso 日本語化 - Google 検索"
+
 --------------------------------------------------------
 
 次は [CMSISのインポートとプロジェクトの作成] です。
