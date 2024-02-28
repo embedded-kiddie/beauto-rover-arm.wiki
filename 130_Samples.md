@@ -42,7 +42,8 @@ Quickstart Panel あるいはファイルメニューから新規プロジェク
   
 ちなみに `C Project (semihosted)` は、[USBシリアル通信プロジェクトのインポート] で解説した通り `Redlib (semihost)` が適用され、LPC-Link などでデバッグする際に PC をホストとして IDE のコンソールに `printf()` の出力を表示させたい場合の選択肢と思われます。
 
-[USBシリアル通信プロジェクトのインポート]:https://github.com/embedded-kiddie/beauto-rover-arm/wiki/123_USBCDC#lib ""
+[USBシリアル通信プロジェクトのインポート]:https://github.com/embedded-kiddie/beauto-rover-arm/wiki/123_USBCDC#-%E3%83%AA%E3%83%B3%E3%82%AF%E3%81%95%E3%82%8C%E3%82%8B%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6 "リンクされるライブラリについて"
+
 --------------------------------------------------------
 
 [目次] のページに戻ります。
