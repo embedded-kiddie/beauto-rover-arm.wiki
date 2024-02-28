@@ -141,7 +141,7 @@ void sciExample(void) {
 }
 ```
 
-コンパイルし、ビュートローバーに焼き込んだら電源を入れ直します。Tera Term を立ち上げ、`VS-WRC003LV COM Port` につなぎます。
+コンパイルし、ビュートローバーに書き込んだら電源を入れ直します。Tera Term を立ち上げ、`VS-WRC003LV COM Port` につなぎます。
 
 [<img width="100%" src="files/004-import-usbcdc-5.png" />](files/004-import-usbcdc-5.png "Tera Termの設定")
 
