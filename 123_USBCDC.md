@@ -129,7 +129,7 @@ void sciExample(void) {
 
 	printf("Circle ratio = %7.4lf\r\n", (double)3.1415926);
 	printf("Cyborg %03d is a Japanese famous animation.\r\n", 9);
-	printf(txt); // ヌル文字に関係なく64文字でカット
+	printf(txt); // sciPrintf()はヌル文字含め64文字で制限される
 
 	printf("%sPlease input a number: ", "\r\n");
 	sciScanf("%8lf", &f); // scanf()は使えない
