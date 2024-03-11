@@ -38,6 +38,16 @@ NXP のアカウント登録後は、次の２つもダウンロードしてお�
 [USBとの接続に様々な問題]:#USBとの接続に様々な問題
 
 ### USBとの接続に様々な問題
+10年以上前の maxOS 11.7.10 Big Sur のせいか、ビュートローバーのリセットスイッチを押しながら USB をつなげても、デスクトップ上にアイコンが現れません。が、USB をつなげたまま再起動すると `CRP DISABLED` が現れます。
+
+![CRP DISABLED](files/CRP_DISABLED.png)
+
+「システムレポート」のハードウェア → USB を見ると、確かに `/dev/disk2` にマウントされているのですが、一旦取り出し再び接続するも、`mount` コマンドでも復活されることが出来ません。
+
+![NXP LPC13XX IFLASH](files/NXP_LPC13XX_IFLASH.png)
+
+マウントさえできれば、以下の情報に従い少しは使えるのですが…
+
 - [「USB経由ISP書き込み」をMacで行う](https://www.facebook.com/notes/344084236658509/)
 - [Mac用USB-ISPツール](https://os.mbed.com/users/okano/notebook/usb-isp-tool-for-mac/)
 
