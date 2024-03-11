@@ -25,8 +25,6 @@ NXP のアカウント登録後は、次の２つもダウンロードしてお�
 
 [VS-WRC103LV]:https://www.vstone.co.jp/products/vs_wrc103lv/index.html "ARMマイコン搭載CPUボード「VS-WRC103LV」 | ヴイストン株式会社"
 
-[USBとの接続に様々な問題]:https://github.com
-
 [USB In-System Programming with the LPC1300]:https://www.nxp.com/docs/en/application-note/AN10986.pdf "AN10986 USB In-System Programming with the LPC1300"
 
 [Mac シリアルコンソール]:https://www.google.com/search?q=Mac+%E3%82%B7%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%B3%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%AB "Mac シリアルコンソール - Google 検索"
@@ -34,6 +32,14 @@ NXP のアカウント登録後は、次の２つもダウンロードしてお�
 [Parallels]:https://www.parallels.com/jp/products/desktop/ "仮想マシンを利用して、 Mac で Windows を実行します |Parallels Desktop"
 
 [LPCXpresso 日本語化]:https://www.google.com/search?q=lpcxpresso+%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%8C%96 "LPCXpresso 日本語化 - Google 検索"
+
+--------------------------------------------------------
+
+[USBとの接続に様々な問題]:#USBとの接続に様々な問題
+
+### USBとの接続に様々な問題
+- [「USB経由ISP書き込み」をMacで行う](https://www.facebook.com/notes/344084236658509/)
+- [Mac用USB-ISPツール](https://os.mbed.com/users/okano/notebook/usb-isp-tool-for-mac/)
 
 --------------------------------------------------------
 
